@@ -1,0 +1,10 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <ItemGroup>
+    <PackageReference Include="FastEndpoints"/>
+  </ItemGroup>
+  
+  <ItemGroup>
+    <ProjectReference Include="..\Catalog.Application\Catalog.Application.csproj" />
+    <ProjectReference Include="..\..\..\Common\Common.Endpoints\Common.Endpoints.csproj" />
+  </ItemGroup>
+</Project>
